@@ -1,5 +1,14 @@
 # Portfolio rebalancing planner
 
+## Visual analysis
+
+![Scenario analysis](scenario-chart.svg)
+
+Fictional 100,000 portfolio moving from 60/40 to 55/45. Costs and taxes excluded.
+
+[Calculation code](analysis.py)
+
+
 Calculate allocation drift in a fictional fully invested portfolio.
 
 ## Run
